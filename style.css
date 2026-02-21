@@ -23,7 +23,7 @@ header{
 main{
     width: 50vw;
     display: flex;
-    gap: 20px;
+    gap: 5%;
     margin: auto;
     justify-content: center;
 }
@@ -47,4 +47,5 @@ You should set the width of
 all hr and section elements to a 
 percent value relative to its parent.
 */
+
 
