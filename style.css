@@ -1,0 +1,49 @@
+@font-face {
+    font-family: Mayaman;
+    src: url(LuxuriousRoman-Regular.ttf);
+}
+body{
+    width: 100vw;
+    padding: 50px 50px;
+    margin: 0 auto;
+    min-height: calc(100vh - 100px);
+    background-color: pink;
+    font-family: Mayaman, Arial, Helvetica, sans-serif
+}
+#image{
+    width: 30%;
+    height: 30%;
+}
+span{
+    font-weight: bold;
+}
+header{
+    text-align: center;
+}
+main{
+    width: 50vw;
+    display: flex;
+    gap: 20px;
+    margin: auto;
+    justify-content: center;
+}
+h2{
+    text-align: center;
+}
+section{
+    width: 50%;
+}
+hr{
+    border: none;
+    height: 2px;
+    background-color: palevioletred;
+    width: 50%;
+}
+
+
+
+/*
+You should set the width of 
+all hr and section elements to a 
+percent value relative to its parent.
+*/
