@@ -4,6 +4,7 @@
 }
 body{
     width: 100vw;
+    height: 100vh;
     padding: 50px auto;
     margin: 0 auto;
     min-height: calc(100vh - 100px);
@@ -11,20 +12,21 @@ body{
     font-family: Mayaman, Arial, Helvetica, sans-serif
 }
 #image{
-    width: 30%;
+    width: 35%;
     height: 30%;
 }
 span{
     font-weight: bold;
 }
 header{
+    padding-top:1%;
     text-align: center;
 }
 main{
-    width: 50vw;
+    width: 45vw;
     display: flex;
     gap: 5%;
-    margin: auto;
+    margin: 2px auto;
     justify-content: center;
 }
 h2{
@@ -32,6 +34,7 @@ h2{
 }
 section{
     width: 50%;
+   
 }
 hr{
     border: none;
@@ -39,13 +42,4 @@ hr{
     background-color: palevioletred;
     width: 50%;
 }
-
-
-
-/*
-You should set the width of 
-all hr and section elements to a 
-percent value relative to its parent.
-*/
-
 
